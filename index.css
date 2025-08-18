@@ -11,7 +11,7 @@ body {
   width: 694px;
 }
 header {
-	background-color: #214555;
+	background-color: #363636;
 }
 #head-inner {
     padding: 25px 0;
@@ -107,7 +107,7 @@ aside {
 }
 .side li a {
 	text-decoration: none;
-	color: #214555;
+	color: #363636;
 }
 .side li a:hover {
 	text-decoration: underline;
@@ -133,7 +133,7 @@ header {
 }
 #head-inner {
     padding: 25px 10px;
-	background-color: #214555;
+	background-color: #363636;
 }
 .description {
 }
